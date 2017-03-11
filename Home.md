@@ -1,0 +1,1 @@
+Welcome to the group6_project4 wiki! Our UML diagrams are going to be here!
