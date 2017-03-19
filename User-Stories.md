@@ -17,3 +17,13 @@ Trevor Spear:
 
 **Confirmation:** When the game starts, we will ensure the computer places all of the ships in the spots we determined in advance. We will also ensure that the computer fires in a consistent pattern.
 # 
+
+# 
+Joseph Kirkpatrick's:
+
+**Card:** As a User, I want to be able to choose the difficulty of the opponent I am facing. I may be feeling like more/less of a challenge depending on my mood.
+
+**Conversation:** The UI will be designed to give the user options on how difficult their opponent will be
+
+**Confirmation:** The user will get to choose how difficult their opponent's ships are placed and how smartly their opponent fires at them. This is variable throughout the game, barring completion of the ship placing phase for the difficulty of their opponent's ship placement and game end for firing
+# 
