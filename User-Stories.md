@@ -9,7 +9,7 @@ Evan Milton's:
 # 
 
 # 
-Nicholas Orrell:
+Trevor Spear:
 
 **Card:** As a User, I want to play against a dumb/predicable opponent. Battleship is hard and I want to be able to win.
 
